@@ -1,0 +1,31 @@
+TEST CASES FOR SAUCEDEMO LOGIN
+
+------------------------------------------------------------
+TC_LOGIN_001: Valid Login
+Pre-conditions: User is on login page
+Steps:
+1. Enter username: standard_user
+2. Enter password: secret_sauce
+3. Click Login
+Expected Result: User is redirected to inventory page
+Actual Result: PASS
+------------------------------------------------------------
+
+TC_LOGIN_002: Invalid Password
+Pre-conditions: User is on login page
+Steps:
+1. Enter username: standard_user
+2. Enter password: wrongpass
+3. Click Login
+Expected Result: Error message "Username and password do not match"
+Actual Result: (Pending execution)
+------------------------------------------------------------
+
+TC_LOGIN_003: Empty Fields
+Pre-conditions: User is on login page
+Steps:
+1. Leave username empty
+2. Leave password empty
+3. Click Login
+Expected Result: Error message "Username is required"
+Actual Result: (Pending execution)

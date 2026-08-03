@@ -1,0 +1,12 @@
+SDLC = Software Development Life Cycle
+It's the process used to build software.
+
+6 Phases:
+1. Requirement Analysis - What does the client want?
+2. Design - How will we build it?
+3. Implementation (Coding) - Writing the code.
+4. Testing - Finding bugs (This is where QA comes in!).
+5. Deployment - Releasing to users.
+6. Maintenance - Fixing issues after release.
+
+Key Takeaway: Testing happens in Phase 4, but good QA should be involved from Phase 1!
