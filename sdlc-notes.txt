@@ -10,3 +10,30 @@ It's the process used to build software.
 6. Maintenance - Fixing issues after release.
 
 Key Takeaway: Testing happens in Phase 4, but good QA should be involved from Phase 1!
+
+SQL 
+SELECT * FROM table_name; -- Gets all columns
+SELECT column1, column2 FROM table_name; -- Gets specific columns
+
+STLC = Software Testing Life Cycle
+It's the process QA teams follow to test software.
+
+6 Phases:
+1. Requirement Analysis - Understand what needs to be tested.
+2. Test Planning - Create the test strategy and estimate effort.
+3. Test Case Development - Write detailed test cases.
+4. Environment Setup - Prepare hardware/software for testing.
+5. Test Execution - Run the tests and log bugs.
+6. Test Closure - Prepare reports and handover.
+
+Key Difference from SDLC:
+SDLC is about BUILDING software. STLC is about TESTING it.
+SDLC: Dev team
+STLC: QA team
+
+SQL Day 2 - WHERE clause with constraints:
+WHERE column = value
+WHERE column > value
+WHERE column BETWEEN value1 AND value2
+WHERE column IN (value1, value2, ...)
+WHERE column LIKE '%pattern%'

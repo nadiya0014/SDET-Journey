@@ -29,3 +29,33 @@ Steps:
 3. Click Login
 Expected Result: Error message "Username is required"
 Actual Result: (Pending execution)
+////
+------------------------------------------------------------
+TC_CART_001: Add Single Item to Cart
+Pre-conditions: User is logged in and on the inventory page
+Steps:
+1. Find a product (e.g., Sauce Labs Backpack)
+2. Click "Add to Cart" button
+3. Click the shopping cart icon
+Expected Result: Cart shows 1 item with correct product name
+Actual Result: (Pending execution)
+------------------------------------------------------------
+
+TC_CART_002: Add Multiple Items to Cart
+Pre-conditions: User is logged in and on the inventory page
+Steps:
+1. Add Sauce Labs Backpack to cart
+2. Add Sauce Labs Bike Light to cart
+3. Click the shopping cart icon
+Expected Result: Cart shows 2 items with correct totals
+Actual Result: (Pending execution)
+------------------------------------------------------------
+
+TC_CART_003: Remove Item from Cart
+Pre-conditions: User is logged in and has 1 item in cart
+Steps:
+1. Click the shopping cart icon
+2. Click "Remove" button for the item
+Expected Result: Cart is empty with "Your cart is empty" message
+Actual Result: (Pending execution)
+------------------------------------------------------------
