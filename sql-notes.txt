@@ -1,0 +1,18 @@
+SQL 
+SELECT * FROM table_name; -- Gets all columns
+SELECT column1, column2 FROM table_name; -- Gets specific column
+
+SQL Day 2 - WHERE clause with constraints:
+WHERE column = value
+WHERE column > value
+WHERE column BETWEEN value1 AND value2
+WHERE column IN (value1, value2, ...)
+WHERE column LIKE '%pattern%'
+
+SQL Day 3:
+LIKE - Pattern matching
+% - Any characters (e.g., 'The%' matches "The Matrix")
+_ - One character (e.g., 'T_e' matches "The")
+ORDER BY column ASC/DESC - Sort results
+LIMIT n - Show only n results
+DISTINCT - Remove duplicates

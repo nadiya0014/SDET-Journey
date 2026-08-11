@@ -59,3 +59,35 @@ Steps:
 Expected Result: Cart is empty with "Your cart is empty" message
 Actual Result: (Pending execution)
 ------------------------------------------------------------
+------------------------------------------------------------
+TC_CHECKOUT_001: Complete Checkout with Valid Details
+Pre-conditions: User is logged in and has items in cart
+Steps:
+1. Click shopping cart icon
+2. Click "Checkout" button
+3. Enter First Name, Last Name, Zip Code
+4. Click "Continue"
+5. Click "Finish"
+Expected Result: Order confirmation message "Thank you for your order!"
+Actual Result: (Pending execution)
+------------------------------------------------------------
+
+TC_CHECKOUT_002: Checkout with Empty Cart
+Pre-conditions: User is logged in with empty cart
+Steps:
+1. Click shopping cart icon (cart is empty)
+2. Click "Checkout" button
+Expected Result: User is redirected back to inventory page OR sees "Add items to cart" message
+Actual Result: (Pending execution)
+------------------------------------------------------------
+
+TC_CHECKOUT_003: Checkout with Missing Zip Code
+Pre-conditions: User is logged in and has items in cart
+Steps:
+1. Click shopping cart icon
+2. Click "Checkout" button
+3. Enter First Name, Last Name (leave Zip Code empty)
+4. Click "Continue"
+Expected Result: Error message "Postal Code is required"
+Actual Result: (Pending execution)
+------------------------------------------------------------

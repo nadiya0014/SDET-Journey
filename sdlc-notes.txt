@@ -11,9 +11,7 @@ It's the process used to build software.
 
 Key Takeaway: Testing happens in Phase 4, but good QA should be involved from Phase 1!
 
-SQL 
-SELECT * FROM table_name; -- Gets all columns
-SELECT column1, column2 FROM table_name; -- Gets specific columns
+
 
 STLC = Software Testing Life Cycle
 It's the process QA teams follow to test software.
@@ -31,9 +29,24 @@ SDLC is about BUILDING software. STLC is about TESTING it.
 SDLC: Dev team
 STLC: QA team
 
-SQL Day 2 - WHERE clause with constraints:
-WHERE column = value
-WHERE column > value
-WHERE column BETWEEN value1 AND value2
-WHERE column IN (value1, value2, ...)
-WHERE column LIKE '%pattern%'
+
+
+BUG LIFE CYCLE (Defect Life Cycle)
+
+States:
+1. New - Bug is logged by QA.
+2. Assigned - Project lead assigns to a developer.
+3. Open - Developer starts analyzing.
+4. Fixed - Developer fixes the bug.
+5. Retest - QA tests the fix.
+6. Closed - Bug is resolved.
+7. Reopened - Bug still exists, goes back to Open.
+
+Severity vs Priority:
+- Severity: How BAD is the bug? (Technical impact)
+- Priority: How URGENT is it to fix? (Business impact)
+
+Example:
+- App crashes (Severity: High, Priority: High)
+- Logo is misaligned (Severity: Low, Priority: Low)
+- CEO's name is misspelled (Severity: Low, Priority: High)
