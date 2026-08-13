@@ -91,3 +91,30 @@ Steps:
 Expected Result: Error message "Postal Code is required"
 Actual Result: (Pending execution)
 ------------------------------------------------------------
+------------------------------------------------------------
+TC_FILTER_001: Filter by Name (A to Z)
+Pre-conditions: User is logged in and on inventory page
+Steps:
+1. Click the filter dropdown
+2. Select "Name (A to Z)"
+Expected Result: Products displayed in alphabetical order (A→Z)
+Actual Result:  Pass
+------------------------------------------------------------
+
+TC_FILTER_002: Filter by Price (Low to High)
+Pre-conditions: User is logged in and on inventory page
+Steps:
+1. Click the filter dropdown
+2. Select "Price (low to high)"
+Expected Result: Products displayed from lowest price to highest price
+Actual Result:  Pass
+------------------------------------------------------------
+
+TC_FILTER_003: Filter by Price (High to Low)
+Pre-conditions: User is logged in and on inventory page
+Steps:
+1. Click the filter dropdown
+2. Select "Price (high to low)"
+Expected Result: Products displayed from highest price to lowest price
+Actual Result:Pass
+------------------------------------------------------------

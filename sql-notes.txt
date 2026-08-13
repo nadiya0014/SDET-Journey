@@ -14,5 +14,15 @@ LIKE - Pattern matching
 % - Any characters (e.g., 'The%' matches "The Matrix")
 _ - One character (e.g., 'T_e' matches "The")
 ORDER BY column ASC/DESC - Sort results
-LIMIT n - Show only n results
+LIMIT n - Show only n results OFFSET: next n
 DISTINCT - Remove duplicates
+
+SQL Day 4 - JOINs:
+INNER JOIN: Returns rows that match in BOTH tables.
+LEFT JOIN: Returns ALL rows from left table + matches from right.
+RIGHT JOIN: Returns ALL rows from right table + matches from left.
+
+Syntax:
+SELECT columns
+FROM table1
+INNER JOIN table2 ON table1.column = table2.column;

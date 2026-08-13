@@ -50,3 +50,22 @@ Example:
 - App crashes (Severity: High, Priority: High)
 - Logo is misaligned (Severity: Low, Priority: Low)
 - CEO's name is misspelled (Severity: Low, Priority: High)
+
+TEST DESIGN TECHNIQUES
+
+1. Equivalence Partitioning (EP):
+   - Divide input into groups (partitions).
+   - Test 1 value from each group.
+   - Example: Age 18-60
+     Valid: 18-60 (test 25)
+     Invalid: <18 (test 16)
+     Invalid: >60 (test 65)
+
+2. Boundary Value Analysis (BVA):
+   - Test the edges of the partitions.
+   - Example: Age 18-60
+     Test: 17, 18, 19 (lower boundary)
+     Test: 59, 60, 61 (upper boundary)
+
+Real-world SDET use:
+When automating a login form, I use EP to test valid/invalid credentials and BVA to test password length limits.

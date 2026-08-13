@@ -11,9 +11,9 @@ const myPromise = new Promise((resolve, reject) => {
   let bugFixed = true; // Change to false to test reject
 
   if (bugFixed) {
-    resolve("✅ Bug has been fixed!");
+    resolve("Bug has been fixed!");
   } else {
-    reject("❌ Bug is still open!");
+    reject(" Bug is still open!");
   }
 });
 
