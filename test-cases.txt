@@ -118,3 +118,59 @@ Steps:
 Expected Result: Products displayed from highest price to lowest price
 Actual Result:Pass
 ------------------------------------------------------------
+------------------------------------------------------------
+TC_LOGOUT_001: Logout from Inventory Page
+Pre-conditions: User is logged in and on the inventory page
+Steps:
+1. Click the hamburger menu (☰) in the top left
+2. Click "Logout" button
+Expected Result: User is redirected to the login page
+Actual Result: pass
+------------------------------------------------------------
+
+TC_LOGOUT_002: Logout and Attempt to Go Back
+Pre-conditions: User is logged out successfully
+Steps:
+1. Click the browser's "Back" button after logout
+Expected Result: User is redirected to login page (not the inventory page)
+Actual Result: pass
+------------------------------------------------------------
+
+TC_LOGOUT_003: Logout from Cart Page
+Pre-conditions: User is logged in and on the cart page
+Steps:
+1. Click the hamburger menu (☰)
+2. Click "Logout" button
+Expected Result: User is redirected to login page
+Actual Result: pass
+------------------------------------------------------------
+------------------------------------------------------------
+TC_DETAILS_001: View Product Details from Inventory
+Pre-conditions: User is logged in and on inventory page
+Steps:
+1. Click on a product name (e.g., "Sauce Labs Backpack")
+Expected Result: User is redirected to product details page with:
+- Product image
+- Product name
+- Product description
+- Product price
+- "Add to cart" button
+Actual Result: (Pending execution)
+------------------------------------------------------------
+
+TC_DETAILS_002: Navigate Back to Inventory from Details
+Pre-conditions: User is on product details page
+Steps:
+1. Click the "Back to products" button
+Expected Result: User is redirected back to inventory page
+Actual Result: (Pending execution)
+------------------------------------------------------------
+
+TC_DETAILS_003: Add Product to Cart from Details Page
+Pre-conditions: User is on product details page
+Steps:
+1. Click "Add to cart" button on the details page
+2. Click the shopping cart icon
+Expected Result: Product is added to cart correctly
+Actual Result: (Pending execution)
+------------------------------------------------------------

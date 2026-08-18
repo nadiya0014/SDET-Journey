@@ -69,3 +69,53 @@ TEST DESIGN TECHNIQUES
 
 Real-world SDET use:
 When automating a login form, I use EP to test valid/invalid credentials and BVA to test password length limits.
+
+TEST PLAN
+A formal document that describes the scope, approach, resources, and schedule of testing activities.
+
+Key Sections:
+1. Scope: What is in/out of testing?
+2. Objectives: What are we trying to achieve?
+3. Strategy: Manual? Automated? Both?
+4. Resources: Who and what tools?
+5. Schedule: Timeline for testing phases.
+6. Risks: Potential blockers (e.g., environment down).
+7. Entry Criteria: When to start testing.
+8. Exit Criteria: When to stop testing (e.g., 95% pass rate).
+
+SDET Connection:
+Automation testers are involved in the test planning phase. We estimate effort for automation, decide which test cases to automate, and identify risks.
+
+Example - Test Plan for Saucedemo:
+- Scope: Testing login, cart, checkout, filter.
+- Strategy: Manual for edge cases, automation for regression.
+- Risks: Test environment instability.
+- Exit Criteria: All critical bugs fixed, 90% test cases passed.
+
+
+//
+BUG REPORT
+
+Bug ID: BUG-001
+Title: Cart does not reset correctly after removing items
+Severity: Major
+Priority: High
+Environment: Chrome 115, Windows 10
+
+Steps to Reproduce:
+1. Go to https://saucedemo.com
+2. Login with standard_user / secret_sauce
+3. Click "Add to cart" for Sauce Labs Backpack
+4. Click shopping cart icon
+5. Click "Remove" button
+6. Observe the cart
+
+Expected Result:
+The cart should show "Your cart is empty" message. The badge on the cart icon should disappear.
+
+Actual Result:
+The badge on the cart icon shows "0". The "Remove" button changes back to "Add to cart". The page does not refresh to show "Your cart is empty" immediately.
+
+Attachments:
+
+Notes: This bug is reproducible 100% of the time.

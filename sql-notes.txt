@@ -26,3 +26,29 @@ Syntax:
 SELECT columns
 FROM table1
 INNER JOIN table2 ON table1.column = table2.column;
+
+SQL Day 5 - More JOINs:
+RIGHT JOIN: Returns ALL rows from right table + matches from left.
+FULL JOIN: Returns ALL rows from both tables.
+Self-JOIN: Joining a table with itself (useful for hierarchical data).
+
+Interview Tip: JOINs are the #1 SQL question in SDET interviews!
+///////////////////////////////////////////////
+-- Count how many movies exist
+SELECT COUNT(*) FROM movies;
+
+-- Get the average rating
+SELECT AVG(rating) FROM movies;
+
+-- Get the total box office sales
+SELECT SUM(boxoffice) FROM movies;
+
+-- Get average rating by director (GROUP BY)
+SELECT director, AVG(rating) AS avg_rating
+FROM movies
+GROUP BY director;
+
+-- Get movies by year with count
+SELECT year, COUNT(*) AS movie_count
+FROM movies
+GROUP BY year;
